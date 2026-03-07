@@ -48,7 +48,7 @@ const Footer = () => (
       </div>
 
       <div className="border-t border-industrial-foreground/10 pt-6 text-center text-sm text-industrial-foreground/50">
-        © {new Date().getFullYear()} Electrica Control Systems & Services. All rights reserved.
+        © {new Date().getFullYear()} Vmaautomation & Services. All rights reserved.
       </div>
     </div>
   </footer>
