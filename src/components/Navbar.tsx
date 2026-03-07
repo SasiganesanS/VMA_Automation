@@ -16,10 +16,7 @@ const Navbar = () => {
     <nav className="bg-card/95 backdrop-blur-md sticky top-0 z-50 shadow-sm border-b border-border">
       <div className="container mx-auto flex items-center justify-between px-4 py-3">
         <a href="#home" className="flex items-center gap-2">
-          <Zap className="w-7 h-7 text-primary" />
-          <span className="font-heading text-xl font-bold text-foreground tracking-tight">
-            Electrica Control Systems
-          </span>
+          <img src="src/assets/Vma-logo.png" alt="VMA Automation Logo" className="w-180 h-20" />
         </a>
 
         {/* Desktop */}

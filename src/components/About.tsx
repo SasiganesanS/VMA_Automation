@@ -20,7 +20,7 @@ const About = () => (
       <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
         <div>
           <p className="text-muted-foreground leading-relaxed text-lg mb-6">
-            Established in 2017, <strong className="text-foreground">Electrica Control Systems &amp; Services</strong> is a trusted supplier of industrial automation products including PLCs, VFD drives, HMIs and electrical control equipment.
+            Established in 2026, <strong className="text-foreground">VMA Automation & Services</strong> is a trusted supplier of industrial automation products including PLCs, VFD drives, HMIs and electrical control equipment.
           </p>
           <p className="text-muted-foreground leading-relaxed">
             We are committed to providing high-quality automation solutions from leading brands like ABB, Siemens, Schneider Electric, Allen Bradley, and Delta. Our experienced team helps businesses optimize their industrial processes with reliable and cost-effective automation components.
@@ -29,16 +29,6 @@ const About = () => (
         <div className="rounded-lg overflow-hidden shadow-lg">
           <img src={aboutImg} alt="Industrial control panel equipment" className="w-full h-80 object-cover" />
         </div>
-      </div>
-
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {stats.map((s) => (
-          <div key={s.label} className="bg-card rounded-lg shadow-md border border-border p-6 text-center">
-            <s.icon className="w-10 h-10 text-primary mx-auto mb-3" />
-            <p className="text-sm text-muted-foreground mb-1">{s.label}</p>
-            <p className="font-heading text-lg font-bold text-card-foreground">{s.value}</p>
-          </div>
-        ))}
       </div>
     </div>
   </section>

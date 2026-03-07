@@ -6,8 +6,7 @@ const Footer = () => (
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
         <div>
           <div className="flex items-center gap-2 mb-4">
-            <Zap className="w-6 h-6 text-accent" />
-            <span className="font-heading text-lg font-bold">Electrica Control</span>
+           <img src="src/assets/Vma-logo.png" alt="VMA Automation Logo" className="w-30 h-auto border border-industrial-foreground/20 rounded" />
           </div>
           <p className="text-sm text-industrial-foreground/70 leading-relaxed">
             Your trusted partner for industrial automation products and electrical control equipment since 2017.
@@ -31,15 +30,19 @@ const Footer = () => (
             <li>VFD Drives</li>
             <li>HMI Panels</li>
             <li>Power Supplies</li>
+            <li>Panel Meters</li>
+            <li>Panel boxes</li>
+            <li>Servo stabilizers</li>
+            <li>Electrical Control Equipment</li>
           </ul>
         </div>
 
         <div>
           <h4 className="font-heading font-bold mb-4">Contact Info</h4>
           <ul className="space-y-2 text-sm text-industrial-foreground/70">
-            <li>+91 98765 43210</li>
-            <li>info@electricacontrol.in</li>
-            <li>Mumbai, Maharashtra</li>
+            <li>+91 73731 22980</li>
+            <li>vmaautomation@gmail.com</li>
+            <li>51/5, Annamar Street Main Road, Perundurai, Erode-638057, Tamil Nadu !!</li>
           </ul>
         </div>
       </div>
